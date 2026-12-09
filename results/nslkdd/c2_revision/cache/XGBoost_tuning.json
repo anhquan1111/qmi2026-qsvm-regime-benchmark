@@ -1,0 +1,241 @@
+{
+  "chosen": {
+    "model": "XGBoost",
+    "params": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 500,
+      "subsample": 0.8
+    },
+    "mean_score": 0.9374063770996619,
+    "std_score": 0.008337401289157899,
+    "se_score": 0.003728599207650288,
+    "n_folds": 5
+  },
+  "best": {
+    "model": "XGBoost",
+    "params": {
+      "learning_rate": 0.1,
+      "max_depth": 5,
+      "n_estimators": 500,
+      "subsample": 0.8
+    },
+    "mean_score": 0.9374063770996619,
+    "std_score": 0.008337401289157899,
+    "se_score": 0.003728599207650288,
+    "n_folds": 5
+  },
+  "threshold": null,
+  "rows": [
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 3,
+        "n_estimators": 200,
+        "subsample": 0.8
+      },
+      "mean_score": 0.9204309644286568,
+      "std_score": 0.011372312842822262,
+      "se_score": 0.005085852915588892,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 3,
+        "n_estimators": 200,
+        "subsample": 1.0
+      },
+      "mean_score": 0.9174422278979295,
+      "std_score": 0.012724733608249711,
+      "se_score": 0.005690673868724507,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 3,
+        "n_estimators": 500,
+        "subsample": 0.8
+      },
+      "mean_score": 0.9269396033453049,
+      "std_score": 0.011924807595108541,
+      "se_score": 0.005332936080253697,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 3,
+        "n_estimators": 500,
+        "subsample": 1.0
+      },
+      "mean_score": 0.9264472507761369,
+      "std_score": 0.010544144231275506,
+      "se_score": 0.004715484653138859,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 5,
+        "n_estimators": 200,
+        "subsample": 0.8
+      },
+      "mean_score": 0.9284462233711597,
+      "std_score": 0.007426483989184494,
+      "se_score": 0.003321224606726068,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 5,
+        "n_estimators": 200,
+        "subsample": 1.0
+      },
+      "mean_score": 0.9279368661040952,
+      "std_score": 0.0064755742356336805,
+      "se_score": 0.00289596483684463,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 5,
+        "n_estimators": 500,
+        "subsample": 0.8
+      },
+      "mean_score": 0.9334317014823446,
+      "std_score": 0.007210210563379493,
+      "se_score": 0.0032245041903607202,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.03,
+        "max_depth": 5,
+        "n_estimators": 500,
+        "subsample": 1.0
+      },
+      "mean_score": 0.9329213888965411,
+      "std_score": 0.008951802687474822,
+      "se_score": 0.004003367866071801,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "n_estimators": 200,
+        "subsample": 0.8
+      },
+      "mean_score": 0.9279328380783882,
+      "std_score": 0.005440338356618018,
+      "se_score": 0.002432993277199476,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "n_estimators": 200,
+        "subsample": 1.0
+      },
+      "mean_score": 0.9289180020916363,
+      "std_score": 0.00896002573495748,
+      "se_score": 0.004007045324702488,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "n_estimators": 500,
+        "subsample": 0.8
+      },
+      "mean_score": 0.932921513954469,
+      "std_score": 0.0069680097148071335,
+      "se_score": 0.0031161886780375343,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 3,
+        "n_estimators": 500,
+        "subsample": 1.0
+      },
+      "mean_score": 0.931422478116778,
+      "std_score": 0.007445343389199515,
+      "se_score": 0.0033296587868157576,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 5,
+        "n_estimators": 200,
+        "subsample": 0.8
+      },
+      "mean_score": 0.9364276324160008,
+      "std_score": 0.009647655025348069,
+      "se_score": 0.0043145624920291475,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 5,
+        "n_estimators": 200,
+        "subsample": 1.0
+      },
+      "mean_score": 0.9339147449444024,
+      "std_score": 0.00826439615970526,
+      "se_score": 0.0036959503212178335,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 5,
+        "n_estimators": 500,
+        "subsample": 0.8
+      },
+      "mean_score": 0.9374063770996619,
+      "std_score": 0.008337401289157899,
+      "se_score": 0.003728599207650288,
+      "n_folds": 5
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "learning_rate": 0.1,
+        "max_depth": 5,
+        "n_estimators": 500,
+        "subsample": 1.0
+      },
+      "mean_score": 0.9349025837469818,
+      "std_score": 0.0071031809234479,
+      "se_score": 0.003176639080261847,
+      "n_folds": 5
+    }
+  ],
+  "selection": "best_mean",
+  "config_signature": "5d3dcb38329a0dbf"
+}

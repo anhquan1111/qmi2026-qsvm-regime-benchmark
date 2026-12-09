@@ -1,0 +1,175 @@
+{
+  "chosen": {
+    "model": "RandomForest",
+    "params": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    },
+    "mean_score": 0.9364460726502475,
+    "std_score": 0.013303524008587987,
+    "se_score": 0.005949516804700647,
+    "n_folds": 5
+  },
+  "best": {
+    "model": "RandomForest",
+    "params": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 200
+    },
+    "mean_score": 0.9364460726502475,
+    "std_score": 0.013303524008587987,
+    "se_score": 0.005949516804700647,
+    "n_folds": 5
+  },
+  "threshold": null,
+  "rows": [
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "n_estimators": 200
+      },
+      "mean_score": 0.9364460726502475,
+      "std_score": 0.013303524008587987,
+      "se_score": 0.005949516804700647,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "n_estimators": 500
+      },
+      "mean_score": 0.9349414127203213,
+      "std_score": 0.011864352597153176,
+      "se_score": 0.005305899783252135,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "n_estimators": 200
+      },
+      "mean_score": 0.9354471364798449,
+      "std_score": 0.014188835023817304,
+      "se_score": 0.006345439926957068,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": null,
+        "min_samples_leaf": 2,
+        "n_estimators": 500
+      },
+      "mean_score": 0.9359518616238471,
+      "std_score": 0.01258655847462194,
+      "se_score": 0.005628880070406144,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": 10,
+        "min_samples_leaf": 1,
+        "n_estimators": 200
+      },
+      "mean_score": 0.9354200579549883,
+      "std_score": 0.013497261073586626,
+      "se_score": 0.006036158654120298,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": 10,
+        "min_samples_leaf": 1,
+        "n_estimators": 500
+      },
+      "mean_score": 0.9324226397429518,
+      "std_score": 0.012619264475782772,
+      "se_score": 0.005643506638779705,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": 10,
+        "min_samples_leaf": 2,
+        "n_estimators": 200
+      },
+      "mean_score": 0.9314293484456411,
+      "std_score": 0.014404126027782425,
+      "se_score": 0.006441720990919105,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": 10,
+        "min_samples_leaf": 2,
+        "n_estimators": 500
+      },
+      "mean_score": 0.9324337914674665,
+      "std_score": 0.012357124337690217,
+      "se_score": 0.005526274005098478,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": 20,
+        "min_samples_leaf": 1,
+        "n_estimators": 200
+      },
+      "mean_score": 0.9364460726502475,
+      "std_score": 0.013303524008587987,
+      "se_score": 0.005949516804700647,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": 20,
+        "min_samples_leaf": 1,
+        "n_estimators": 500
+      },
+      "mean_score": 0.9349414127203213,
+      "std_score": 0.011864352597153176,
+      "se_score": 0.005305899783252135,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "n_estimators": 200
+      },
+      "mean_score": 0.9354471364798449,
+      "std_score": 0.014188835023817304,
+      "se_score": 0.006345439926957068,
+      "n_folds": 5
+    },
+    {
+      "model": "RandomForest",
+      "params": {
+        "max_depth": 20,
+        "min_samples_leaf": 2,
+        "n_estimators": 500
+      },
+      "mean_score": 0.9359518616238471,
+      "std_score": 0.01258655847462194,
+      "se_score": 0.005628880070406144,
+      "n_folds": 5
+    }
+  ],
+  "selection": "best_mean",
+  "config_signature": "5d3dcb38329a0dbf"
+}
