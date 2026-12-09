@@ -2,7 +2,7 @@
 
 Code, protocol files, per-run results and audit scripts for the manuscript
 
-> Minh Tuan Pham, Phuc Hao Do, Nang Hung Van Nguyen, Quang Anh Nguyen, Quan Tran Anh Vo.
+> Nang Hung Van Nguyen, Quan Tran Anh Vo, Phuc Hao Do, Quang Anh Nguyen, Minh Tuan Pham.
 > *Regime-dependent performance of a four-qubit quantum kernel support vector
 > machine for network intrusion detection: an empirical benchmark on NSL-KDD
 > and UNSW-NB15.* Submitted to Quantum Machine Intelligence.
